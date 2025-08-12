@@ -1,0 +1,444 @@
+/* global style */
+
+body{
+    margin: 0;
+    font-family: "Alegreya Sans", sans-serif;
+}
+
+.clr{
+    clear: both;
+}
+
+.txt-color{
+    color: #686868;
+}
+
+.container{
+    width: 80%;
+    margin: auto;
+}
+
+h2{
+    font-size: 32px;
+}
+
+
+/* header section */
+
+#header{
+    height: 100vh;
+    background-image: url(../images/drew-coffman-1872.jpg);
+    background-size: cover;
+    background-position: center center;
+}
+
+.header-img{
+    display: inline-block;
+    width: 19%;
+    margin-top: 20px;
+}
+
+.header-img img{
+    width: 80%;
+}
+
+.header-links{
+    display: inline-block;
+    width: 80%;
+    text-align: right;
+}
+
+.header-links ul{
+    list-style: none;
+}
+
+.header-links ul li{
+    display: inline-block;
+    margin: 0 10px;
+}
+
+.header-links ul a{
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.header-links ul a:hover{
+    color: #8e7754;
+}
+
+
+#home{
+    text-align: center;
+    color: white;
+    padding: 50px;
+    line-height: 1.5;
+}
+
+#home h1{
+    font-size: 70px;
+}
+
+#home p{
+    font-size: 20px;
+}
+
+#home button{
+    background-color: #8E7754;
+    padding: 20px;
+    margin-top: 20px;
+    color: white;
+    border: #8E7754 2px solid;
+    border-radius: 5px;
+}
+
+#home button:hover{
+    background-color: white;
+    color: black;
+}
+
+#home .transparent{
+    background-color: transparent;
+    border-color: white;
+}
+/* who-section */
+
+
+.who-section{
+    text-align: center;
+    padding: 50px 0;
+}
+
+.who-image{
+    width: 35%;
+    display: inline-block;
+    vertical-align: top;
+}
+
+.who-image img{
+    width: 100%;
+}
+
+.who-content{
+    width: 40%;
+    display: inline-block;
+    text-align: left;
+    margin: 50px 0 0 50px;
+}
+
+.who-content p{
+    width: 86%;
+    margin-top: 35px;
+    line-height: 2;
+}
+
+.who-content ul{
+    padding: 0;
+}
+
+.who-content li img{
+    width: 7%;
+    border: #969696 solid 1px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.who-content li{
+    list-style: none;
+    margin: 20px 0;
+}
+
+
+
+/* location-section */
+
+
+
+.location-section{
+    background-color: #F8F8F8;
+    text-align: center;
+}
+
+.location-content{
+    display: inline-block;
+    width: 40%;
+    text-align: left;
+    margin: 50px 50px 0 0;
+}
+
+.location-content p{
+    margin-top: 35px;
+    width: 93%;
+    line-height: 2;
+}
+
+.location-image{
+    display: inline-block;
+    width: 45%;
+    vertical-align: top;
+    margin: 50px;
+}
+
+.location-image img{
+    width: 100%;
+}
+
+
+
+/* baking-section */
+
+
+.baking-section{
+    text-align: center;
+    margin: 50px 0;
+}
+
+.baking-section .container{
+    width: 80%;
+    margin: auto;
+}
+.baking-content p{
+    margin-bottom: 40px;
+}
+
+.baking-section .card{
+    float:left;
+    width: 33%;
+    margin: 2px;
+}
+
+.baking-section .card img{
+    width: 100%;
+}
+
+.baking-section .card p{
+    width: 99%;
+    line-height: 2;
+}
+
+
+
+/* contact-section */
+
+
+.contact-section{
+    background-color: #F8F8F8;
+}
+
+.contact-section .contact-content{
+    float: left;
+    width: 40%;
+    margin: 50px 0;
+}
+
+.contact-content img{
+    background-color: #8E7754;
+    width: 5%;
+    border-radius: 50%;
+    margin-right: 5px;
+}
+
+.contact-content ul{
+    padding: 0;
+}
+
+.contact-content{
+    margin: 30px;
+}
+
+.contact-content p{
+    margin-bottom: 30px;
+    width: 87%;
+    line-height: 2;
+}
+
+.contact-content li{
+    list-style: none;
+    margin: 20px 0;
+
+}
+
+.contact-section .contact-map{
+    float: right;
+    width: 40%;
+    margin: 50px 0;
+}
+
+
+/* about-section */
+
+.about-section p{
+    line-height: 2;
+}
+
+.about-section .container{
+    padding: 50px 0;
+}
+
+.about-section img{
+    width: 5%;
+}
+
+.color{
+    color: #969696;
+}
+
+.about-section{
+    background-color: #403D38;
+}
+
+.about-section h3{
+    color: white;
+    margin-left: 30px;
+}
+
+.about-section li{
+    list-style: none;
+    border-bottom: #686868 solid 1px;
+    line-height: 3;
+}
+
+.about-content h3{
+    margin-left: 0;
+}
+
+.item{
+    float: left;
+    width: 25%;
+}
+
+.contact-details img{
+    width: 10%;
+}
+
+.contact-details a{
+    text-decoration: none;
+    color: #969696;
+}
+
+.contact-details a:hover{
+    color: white;
+}
+
+/* footer section */
+
+
+.footer{
+    text-align: center;
+    background-color: #353330;
+    padding: 50px;
+}
+
+.footer p{
+    margin: 30px;
+}
+
+.footer-img{
+    width: 25%;
+}
+
+.footer span img{
+    width: 4%;
+    background-color: #403D38;
+    border-radius: 50%;
+    margin-right: 5px;
+}
+
+.facebook:hover{
+    background-color: #3B5998;
+}
+
+.twitter:hover{
+    background-color: #00ACED;
+}
+
+.google:hover{
+    background-color: #DD4B39;
+}
+
+.linkedin:hover{
+    background-color: #007BB5;
+}
+
+/* responsive style */
+
+@media (max-width:767px) {
+
+    #home button{
+        display: inline-block;
+        width: 49%;
+        padding: 10px;
+    }
+
+    #header .header-links {
+        display: none;
+    }
+
+    #header .header-img {
+        width: 50%;
+        display: flex;
+        justify-content: center;
+        margin: auto;
+    }
+
+    #header .header-img img{
+        margin: 20px 0;
+    }
+
+    #who .who-image , .who-content{
+        display: block;
+        width: 100%;
+    }
+
+    #location .location-content , .location-image{
+        display: block;
+        width: 100%;
+        margin: auto;
+    }
+    
+    #location .location-content{
+        padding-top: 10px;
+    }
+
+    .baking-section .card{
+        float: none;
+        width: 100%;
+    }
+
+    #contact .contact-content{
+        float: none;
+        width: 100%;
+    }
+
+    .contact-section .contact-map{
+        float: none;
+        width: 100%;
+        margin: auto;
+        padding-bottom: 20px;
+    }
+
+    #contact iframe{
+        width: 100%;
+    }
+
+    #about .item{
+        float: none;
+        width: 100%;
+    }
+
+    #about .item ul{
+        padding: 0;
+    }
+
+    #about .item h3{
+        margin: 30px 0 0 0;
+    }
+
+    .footer span img{
+        width: 10%;
+    }
+
+    .footer-img{
+    width: 100%;
+    }
+}
